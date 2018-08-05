@@ -9,8 +9,8 @@ Clone & npm install
 
 Start server for dev:
 
-npm run start
+_`npm run start`_
 
 Build for prod:
 
-npm run build
+_`npm run build`_
