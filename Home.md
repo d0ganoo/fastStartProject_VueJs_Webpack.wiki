@@ -5,12 +5,12 @@ Webpack configuration is split in 3 files:
 * webpack.dev.js
 * webpack.prod.js
 
-Clone & npm install
+Clone & _`npm install`_
 
-Start server for dev:
+**Start server for dev:**
 
 _`npm run start`_
 
-Build for prod:
+**Build for prod:**
 
 _`npm run build`_
